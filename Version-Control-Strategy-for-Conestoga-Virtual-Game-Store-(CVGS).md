@@ -1,4 +1,3 @@
-## Version Control Strategy for Conestoga Virtual Game Store (CVGS)
 
 ### Which Kind of Source Control Do We Employ?
 
